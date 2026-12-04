@@ -18,5 +18,5 @@
 ## 获取
 
 开发者：扫地僧
-已入驻爱发电：https://afdian.com/a/musehub
+已入驻爱发电：https://afdian.com/item/a2bcde0cefbe11f18527525400c8052f
 （新版本与激活码在爱发电发布）
